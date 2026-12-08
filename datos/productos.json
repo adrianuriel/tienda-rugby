@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "nombre": "botin",
+    "precio": 40000,
+    "img": "img/botin.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "pelota",
+    "precio": 30000,
+    "img": "img/pelota.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "remera",
+    "precio": 25000,
+    "img": "img/remera.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "short",
+    "precio": 12000,
+    "img": "img/short.jpg"
+  }
+]

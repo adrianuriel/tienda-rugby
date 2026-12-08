@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Tienda</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="../index.html"
+          ><img src="../img/logo.jpg" alt=""
+        /></a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <!--👉 Agregar un link al carrito, con un ID para el contador -->
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="inicio">
+        <h1>Bienvenida a la tienda</h1>
+        <p class="parrafo">
+          Pagina de rugby para comprar articulos sobre este deporte.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <article class="card text-dark">
+            <img src="../img/botin.jpg" alt="imagen de un botin" />
+            <h3>Botin</h3>
+            <p>Descripcion: botin negro 8 tapones</p>
+            <p>Precio: $40000</p>
+            <button class="btn bg-secondary text-dark">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article class="card text-dark">
+            <img src="../img/pelota.jpg" alt="imagen pelota" />
+            <h3>Pelota</h3>
+            <p>Descripcion: pelota gilbert</p>
+            <p>Precio: $30000</p>
+            <button class="btn bg-secondary text-dark">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article class="card text-dark">
+            <img src="../img/remera.jpg" alt="imagen remera" />
+            <h3>Remera</h3>
+            <p>Descripcion: remera oficial partido Puma</p>
+            <p>Precio: $25000</p>
+            <button class="btn bg-secondary text-dark">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article class="card text-dark">
+            <img src="../img/short.jpg" alt="imagen de un short" />
+            <h3>Short</h3>
+            <p>Descripcion: short de gabardina</p>
+            <p>Precio: $12000</p>
+            <button class="btn bg-secondary text-dark">
+              Agregar al carrito
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Sitio realizado por adrian para Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/whatsapp.png" alt="logo-whatsapp" /></li>
+          <li><img src="../img/social.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <!-- Sweet Alert si lo quieren usar -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!--👉 Agregar type module y enlace al index.js -->
+    <script src="../js/index.js" type="module"></script>
+  </body>
+</html>
