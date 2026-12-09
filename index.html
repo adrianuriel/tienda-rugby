@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Tienda</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="./index.html">
+          <img src="./img/logo.jpg" alt="Logo de la tienda" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono">
+              🛒<span id="contador-carrito"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="inicio">
+        <h1>Bienvenida a la tienda</h1>
+        <p class="parrafo">
+          Página de rugby para comprar artículos sobre este deporte.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <article
+            class="card text-dark"
+            data-nombre="Botín"
+            data-precio="40000"
+            data-img="img/botin.jpg"
+          >
+            <img src="./img/botin.jpg" alt="imagen de un botin" />
+            <h3>Botín</h3>
+            <p>Descripción: botín negro 8 tapones</p>
+            <p>Precio: $40000</p>
+            <button class="btn bg-secondary text-dark btn-agregar">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article
+            class="card text-dark"
+            data-nombre="Pelota"
+            data-precio="30000"
+            data-img="img/pelota.jpg"
+          >
+            <img src="./img/pelota.jpg" alt="imagen pelota" />
+            <h3>Pelota</h3>
+            <p>Descripción: pelota Gilbert</p>
+            <p>Precio: $30000</p>
+            <button class="btn bg-secondary text-dark btn-agregar">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article
+            class="card text-dark"
+            data-nombre="Remera"
+            data-precio="25000"
+            data-img="img/remera.jpg"
+          >
+            <img src="./img/remera.jpg" alt="imagen remera" />
+            <h3>Remera</h3>
+            <p>Descripción: remera oficial partido Puma</p>
+            <p>Precio: $25000</p>
+            <button class="btn bg-secondary text-dark btn-agregar">
+              Agregar al carrito
+            </button>
+          </article>
+
+          <article
+            class="card text-dark"
+            data-nombre="Short"
+            data-precio="12000"
+            data-img="img/short.jpg"
+          >
+            <img src="./img/short.jpg" alt="imagen de un short" />
+            <h3>Short</h3>
+            <p>Descripción: short de gabardina</p>
+            <p>Precio: $12000</p>
+            <button class="btn bg-secondary text-dark btn-agregar">
+              Agregar al carrito
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Adrián para Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="./img/whatsapp.png" alt="logo-whatsapp" /></li>
+          <li><img src="./img/social.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
